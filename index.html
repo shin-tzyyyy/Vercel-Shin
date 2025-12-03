@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chat AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- HEADER -->
+    <header>
+        <h2>Chat AI</h2>
+        <div class="header-buttons">
+            <button id="themeToggle">🌙</button>
+            <button id="clearBtn">🗑️</button>
+        </div>
+    </header>
+
+    <!-- CHAT BODY -->
+    <div id="chatBox" class="chat-box"></div>
+
+    <!-- LOADING TEXT -->
+    <div id="loading" class="loading hidden">AI sedang mengetik…</div>
+
+    <!-- INPUT -->
+    <div class="input-area">
+        <input type="text" id="userInput" placeholder="Ketik pesan...">
+        <button id="sendBtn">➤</button>
+    </div>
+
+</div>
+
+<audio id="notifSound" src="https://assets.mixkit.co/sfx/preview/mixkit-bell-notification-933.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
